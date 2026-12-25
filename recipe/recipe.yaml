@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: borb
-  version: "3.0.9"
+  version: "3.1.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/borb-${{ version }}.tar.gz
-  sha256: 36671baf34f067f027d68c7b2bc7ee378529575e1ae58e3521400658715fa190
+  sha256: fe596d9826ec3b7bd31a27ad4291d35f21d290032565071703a1a2c163775f1d
 
 build:
   number: 0
